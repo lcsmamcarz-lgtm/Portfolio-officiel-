@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucas Mamcarz – Étudiant éco-gestion, finance & stratégie</title>
+<meta name="description" content="Portfolio de Lucas Mamcarz, étudiant en licence éco-gestion à SKEMA Business School, à la recherche d’un stage de fin d’études.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--nuit:#0b1530;--bleu:#1d3a8a;--or:#e2b04a;--clair:#f6f8fc;--texte:#1e2a44;--gris:#6b7690}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;color:var(--texte);background:var(--clair);line-height:1.65}
+a{text-decoration:none;color:inherit}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:rgba(11,21,48,.92);backdrop-filter:blur(8px)}
+nav .logo{color:#fff;font-weight:700;letter-spacing:.5px}
+nav .logo span{color:var(--or)}
+nav ul{display:flex;gap:22px;list-style:none}
+nav ul a{color:#cfd8ee;font-size:.92rem;font-weight:500;transition:.2s}
+nav ul a:hover{color:var(--or)}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 6% 80px;color:#fff;background:radial-gradient(circle at 20% 20%,#2a4cc0 0,transparent 45%),radial-gradient(circle at 85% 80%,#7a5a14 0,transparent 40%),linear-gradient(135deg,var(--nuit),#14275c)}
+.avatar{width:120px;height:120px;border-radius:50%;margin:0 auto 24px;display:flex;align-items:center;justify-content:center;font:800 2.6rem "Playfair Display",serif;color:var(--nuit);background:linear-gradient(135deg,var(--or),#f6dc9a);box-shadow:0 0 0 6px rgba(226,176,74,.25)}
+.hero small{color:var(--or);letter-spacing:3px;text-transform:uppercase;font-weight:600}
+.hero h1{font:800 clamp(2.4rem,7vw,4.4rem)/1.1 "Playfair Display",serif;margin:12px 0}
+.hero p{max-width:640px;margin:0 auto 30px;font-size:1.15rem;color:#d9e1f5}
+.btn{display:inline-block;padding:13px 28px;margin:6px;border-radius:50px;font-weight:600;transition:.25s}
+.btn.or{background:var(--or);color:var(--nuit)}
+.btn.or:hover{transform:translateY(-3px);box-shadow:0 10px 25px rgba(226,176,74,.4)}
+.btn.ligne{border:2px solid rgba(255,255,255,.5);color:#fff}
+.btn.ligne:hover{background:#fff;color:var(--nuit)}
+.statut{display:inline-block;margin-top:26px;padding:8px 18px;border-radius:50px;background:rgba(255,255,255,.1);font-size:.92rem}
+.statut::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#4ade80;margin-right:8px;box-shadow:0 0 8px #4ade80}
+section{padding:90px 6%}
+.conteneur{max-width:1000px;margin:0 auto}
+h2{font:700 2.2rem "Playfair Display",serif;color:var(--bleu);text-align:center;margin-bottom:8px}
+.sous{text-align:center;color:var(--gris);margin-bottom:46px}
+h2::after{content:"";display:block;width:60px;height:4px;border-radius:4px;background:var(--or);margin:12px auto 0}
+.chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;margin-top:-60px;position:relative;z-index:2;padding:0 6%}
+.chiffre{background:#fff;border-radius:16px;padding:24px;text-align:center;box-shadow:0 12px 30px rgba(20,39,92,.12)}
+.chiffre b{display:block;font:800 2rem "Playfair Display",serif;color:var(--bleu)}
+.chiffre span{color:var(--gris);font-size:.9rem}
+.apropos{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}
+.apropos p{margin-bottom:14px}
+.carte{background:#fff;border-radius:16px;padding:26px;box-shadow:0 8px 24px rgba(20,39,92,.08)}
+.carte h3{color:var(--bleu);margin-bottom:10px}
+.carte ul{list-style:none}
+.carte li{padding:6px 0;border-bottom:1px solid #eef1f8}
+.carte li:last-child{border:0}
+.barre{margin-bottom:20px}
+.barre div:first-child{display:flex;justify-content:space-between;font-weight:600;margin-bottom:6px}
+.fond{height:10px;background:#e3e8f4;border-radius:10px;overflow:hidden}
+.fond i{display:block;height:100%;width:0;border-radius:10px;background:linear-gradient(90deg,var(--bleu),var(--or));transition:width 1.4s ease}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.fond-sombre{background:var(--nuit);color:#fff}
+.fond-sombre h2{color:#fff}
+.fond-sombre .sous{color:#aab6d6}
+.frise{position:relative;padding-left:34px;border-left:3px solid var(--or);max-width:760px;margin:0 auto}
+.etape{position:relative;margin-bottom:34px;background:rgba(255,255,255,.06);border-radius:14px;padding:22px 24px}
+.etape::before{content:"";position:absolute;left:-44px;top:26px;width:15px;height:15px;border-radius:50%;background:var(--or);box-shadow:0 0 0 5px rgba(226,176,74,.25)}
+.etape h3{color:#fff}
+.etape .date{color:var(--or);font-size:.88rem;font-weight:600;margin:2px 0 8px}
+.etape p{color:#c9d3ec}
+.projet{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 24px rgba(20,39,92,.08);transition:.3s}
+.projet:hover{transform:translateY(-8px);box-shadow:0 18px 40px rgba(20,39,92,.18)}
+.projet .haut{height:90px;display:flex;align-items:center;justify-content:center;font-size:2.4rem;background:linear-gradient(135deg,var(--bleu),#3b63d6)}
+.projet .corps{padding:24px}
+.projet h3{color:var(--bleu);margin-bottom:8px}
+.tags{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:.78rem;font-weight:600;padding:4px 12px;border-radius:50px;background:#eaf0ff;color:var(--bleu)}
+.pastilles{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.pastilles span{background:#fff;padding:12px 22px;border-radius:50px;font-weight:600;box-shadow:0 4px 14px rgba(20,39,92,.08)}
+.contact{text-align:center;background:linear-gradient(135deg,var(--bleu),var(--nuit));color:#fff}
+.contact h2{color:#fff}
+.contact p{max-width:600px;margin:0 auto 26px;color:#d9e1f5}
+footer{text-align:center;padding:26px;background:#070e22;color:#8d9abc;font-size:.88rem}
+.apparait{opacity:0;transform:translateY(30px);transition:.8s}
+.apparait.visible{opacity:1;transform:none}
+@media(max-width:760px){nav ul{display:none}.apropos{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="#accueil">Lucas <span>Mamcarz</span></a>
+  <ul>
+    <li><a href="#apropos">À propos</a></li>
+    <li><a href="#competences">Compétences</a></li>
+    <li><a href="#parcours">Parcours</a></li>
+    <li><a href="#projets">Projets</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="accueil">
+  <div>
+    <div class="avatar">LM</div>
+    <small>Portfolio</small>
+    <h1>Lucas Mamcarz</h1>
+    <p>Étudiant en licence éco-gestion, passionné par la finance et la stratégie de croissance.</p>
+    <a class="btn or" href="#contact">Me contacter</a>
+    <a class="btn ligne" href="CV.pdf" target="_blank">Télécharger mon CV</a><br>
+    <span class="statut">Disponible : à la recherche d’un stage de fin d’études</span>
+  </div>
+</header>
+
+<div class="chiffres">
+  <div class="chiffre"><b>2025</b><span>Baccalauréat obtenu</span></div>
+  <div class="chiffre"><b>B2</b><span>Anglais et espagnol</span></div>
+  <div class="chiffre"><b>2</b><span>Expériences en gestion de patrimoine</span></div>
+  <div class="chiffre"><b>SKEMA</b><span>Campus de Lille</span></div>
+</div>
+
+<section id="apropos">
+  <div class="conteneur apparait">
+    <h2>À propos</h2>
+    <p class="sous">Qui suis-je ?</p>
+    <div class="apropos">
+      <div>
+        <p>Étudiant à <strong>SKEMA Business School</strong> (programme ESDHEM, campus de Lille), je prépare les concours d’admission sur titre des grandes écoles de commerce tout en suivant une licence éco-gestion.</p>
+        <p>Attiré par la <strong>finance</strong> et la <strong>stratégie de croissance</strong>, j’ai déjà monté le projet d’un cabinet indépendant de conseil en gestion de patrimoine et découvert le métier en stage, au contact de vrais clients.</p>
+        <p>Je cherche aujourd’hui un stage de fin d’études pour mettre mes compétences en pratique et apprendre auprès de professionnels.</p>
+      </div>
+      <div class="carte">
+        <h3>En bref</h3>
+        <ul>
+          <li>📍 Lille, Hauts-de-France</li>
+          <li>🎓 Licence éco-gestion</li>
+          <li>🎯 Objectif : écoles de commerce</li>
+          <li>💼 Secteur visé : finance, patrimoine</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="competences" style="background:#fff">
+  <div class="conteneur apparait">
+    <h2>Mes compétences</h2>
+    <p class="sous">Ce que je sais faire</p>
+    <div class="apropos">
+      <div>
+        <div class="barre"><div><span>Gestion de projet</span><span>80 %</span></div><div class="fond"><i data-w="80"></i></div></div>
+        <div class="barre"><div><span>Analyse financière</span><span>75 %</span></div><div class="fond"><i data-w="75"></i></div></div>
+        <div class="barre"><div><span>Stratégie marketing</span><span>75 %</span></div><div class="fond"><i data-w="75"></i></div></div>
+        <div class="barre"><div><span>Communication digitale</span><span>70 %</span></div><div class="fond"><i data-w="70"></i></div></div>
+      </div>
+      <div class="carte">
+        <h3>Langues</h3>
+        <ul>
+          <li>🇫🇷 Français : langue maternelle</li>
+          <li>🇬🇧 Anglais : niveau B2</li>
+          <li>🇪🇸 Espagnol : niveau B2</li>
+        </ul>
+      </div>
+    </div>
+    <h3 style="text-align:center;color:var(--bleu);margin:40px 0 16px">Qualités</h3>
+    <div class="pastilles">
+      <span>Rigueur</span><span>Esprit d’analyse</span><span>Sens du contact client</span><span>Autonomie</span><span>Esprit d’équipe</span>
+    </div>
+  </div>
+</section>
+
+<section class="fond-sombre" id="parcours">
+  <div class="conteneur apparait">
+    <h2>Mon parcours académique</h2>
+    <p class="sous">Mes études</p>
+    <div class="frise">
+      <div class="etape">
+        <h3>Programme ESDHEM – SKEMA Business School</h3>
+        <div class="date">Campus de Lille · En cours</div>
+        <p>Licence éco-gestion et préparation aux concours d’admission sur titre des grandes écoles de commerce. Enseignements axés sur l’économie, la comptabilité et la stratégie d’entreprise.</p>
+      </div>
+      <div class="etape">
+        <h3>Baccalauréat général</h3>
+        <div class="date">Lycée de l’Escaut, Valenciennes · Obtenu en 2025</div>
+        <p>Spécialités mathématiques et sciences de la vie et de la Terre, avec mention assez bien.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projets">
+  <div class="conteneur apparait">
+    <h2>Mes projets</h2>
+    <p class="sous">Mes réalisations et expériences</p>
+    <div class="grille">
+      <article class="projet">
+        <div class="haut">🚀</div>
+        <div class="corps">
+          <h3>Lancement d’une auto-entreprise</h3>
+          <p>Création du business plan, de l’étude de marché et de la stratégie d’acquisition de clients pour le lancement d’un cabinet indépendant de conseil en gestion de patrimoine.</p>
+          <div class="tags"><span>Business plan</span><span>Étude de marché</span><span>Stratégie</span></div>
+        </div>
+      </article>
+      <article class="projet">
+        <div class="haut">💼</div>
+        <div class="corps">
+          <h3>Stage : conseiller en gestion de patrimoine</h3>
+          <p>Participation aux rendez-vous clients, recueil des besoins et aide à la rédaction des propositions commerciales pour l’optimisation et la transmission du patrimoine.</p>
+          <div class="tags"><span>Relation client</span><span>Patrimoine</span><span>Propositions commerciales</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="conteneur apparait">
+    <h2>Contact</h2>
+    <p>Je suis actuellement à la recherche d’un stage de fin d’études pour mettre en pratique mes compétences. N’hésitez pas à m’écrire, je réponds rapidement.</p>
+    <a class="btn or" href="mailto:ton-email@exemple.com">✉ ton-email@exemple.com</a>
+    <a class="btn ligne" href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+  </div>
+</section>
+
+<footer>© 2026 Lucas Mamcarz · Étudiant à SKEMA Business School, Lille</footer>
+
+<script>
+const obs = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) {
+    e.target.classList.add("visible");
+    e.target.querySelectorAll("[data-w]").forEach(b => b.style.width = b.dataset.w + "%");
+  }
+}), {threshold: .15});
+document.querySelectorAll(".apparait").forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
